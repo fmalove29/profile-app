@@ -1,0 +1,26 @@
+:root {
+  /* 🎨 Primary palette */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+
+  --color-danger: #ef4444;
+  --color-success: #22c55e;
+
+  /* 🧱 Neutral */
+  --color-bg: #0f172a;
+  --color-card: #111827;
+  --color-border: #1f2937;
+  --color-text: #e5e7eb;
+
+  /* 📐 Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* 📏 Spacing system */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+}
